@@ -1,0 +1,19 @@
+public class Power {
+    public static void main(String[] args){
+
+        //Compute integer power of 2
+        int e;
+        int result;
+        for (int i=0 ; i < 10; i++){
+            result = 1;
+            e = 1;
+            while ( e > 0 ){
+                result *= 2;
+            e--;
+         }
+
+        System.out.println("2 to the  "+ i + " power is "+ result);
+    }
+}
+    
+}
